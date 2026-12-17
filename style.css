@@ -1,11 +1,11 @@
-:root{--bg:#f4f7f6;--ink:#16202a;--mute:#52606d;--line:#d3dcd8;--card:#fff;--accent:#0b6e5f;--tint:#e3f1ee;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif}
+:root{--bg:#f4f6f6;--ink:#16202a;--mute:#52606d;--line:#d3dcd8;--card:#fff;--accent:#0b6e5f;--tint:#e3f1ee;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif}
 :root{color-scheme:only light}
 *{box-sizing:border-box}html{scroll-padding-top:5rem}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.08rem/1.72 var(--serif)}
 a{color:var(--accent);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 h1,h2,h3,.brand,nav a,.kicker,figcaption,th{font-family:var(--sans)}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.5rem 1rem;z-index:9}
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar{max-width:1120px;margin:auto;padding:.7rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:1.05rem}
 nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
@@ -55,7 +55,7 @@ dialog img{max-width:96vw;max-height:90vh;display:block;border-radius:6px;backgr
 @media print{header,#prog,.toc,.pager{display:none}body{background:#fff;color:#000}.layout{display:block}}
 @media(prefers-reduced-motion:no-preference){.hero h1{animation:rise .7s ease both}@keyframes rise{from{opacity:0;transform:translateY(10px)}}}
 /* v2 redesign */
-:root{--deep:#0c2a2c;--amber:#f2b134}
+:root{--deep:#0d2a2c;--amber:#f2b236}
 .brand{display:flex;align-items:center;gap:.6rem}.brand img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--accent)}
 .herobg{background:var(--deep);color:#eaf3f0;border-bottom:4px solid var(--amber)}
 .hero{padding:4rem 1.25rem 4.5rem;align-items:center}
