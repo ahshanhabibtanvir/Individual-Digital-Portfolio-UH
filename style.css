@@ -51,7 +51,7 @@ footer{border-top:1px solid var(--line);padding:1.75rem 0;color:var(--mute);font
 dialog{border:0;padding:0;background:none;max-width:96vw;max-height:94vh}dialog::backdrop{background:rgba(5,10,10,.82)}
 dialog img{max-width:96vw;max-height:90vh;display:block;border-radius:6px;background:#fff}dialog button{position:absolute;right:.5rem;top:.5rem;font:600 .9rem var(--sans);padding:.4rem .8rem;border-radius:6px;border:0;cursor:pointer}
 @media(max-width:860px){.hero{grid-template-columns:1fr;gap:2rem;padding-top:2.5rem}.layout{grid-template-columns:1fr;gap:0}.toc{display:none}
-#menu{display:block}nav{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);display:none}nav.open{display:block}nav ul{flex-direction:column;padding:.5rem 1.25rem}}
+#menu{display:block}header #nav{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);display:none}header #nav.open{display:block}nav ul{flex-direction:column;padding:.5rem 1.25rem}}
 @media print{header,#prog,.toc,.pager{display:none}body{background:#fff;color:#000}.layout{display:block}}
 @media(prefers-reduced-motion:no-preference){.hero h1{animation:rise .7s ease both}@keyframes rise{from{opacity:0;transform:translateY(10px)}}}
 /* v2 redesign */
